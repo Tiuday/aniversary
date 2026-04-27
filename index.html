@@ -1,0 +1,1434 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Happy 2 Months,
+Cheesecake 💕 From Your Day</title><link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Quicksand:wght@300;400;500;600;700&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet"><style> :root {
+    --pink-light: #ffe0ec;
+    --pink: #ff6b9d;
+    --pink-deep: #e84393;
+    --rose: #fd79a8;
+    --lavender: #a29bfe;
+    --peach: #ffeaa7;
+    --coral: #ff7675;
+    --white: #fff;
+    --cream: #fff5f7;
+    --text-dark: #2d132c;
+    --text-soft: #6c5070;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: var(--cream);
+    color: var(--text-dark);
+    overflow-x: hidden;
+    cursor: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='20' height='20' viewBox='0 0 20 20'><text y='15' font-size='15'>💗</text></svg>") 10 10, auto;
+}
+
+.hearts-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.floating-heart {
+    position: absolute;
+    bottom: -80px;
+    animation: floatUp linear infinite;
+    opacity: 0.15;
+    font-size: 24px;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(1);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 0.15;
+    }
+
+    90% {
+        opacity: 0.15;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg) scale(0.5);
+        opacity: 0;
+    }
+}
+
+.sparkle {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+    font-size: 12px;
+    animation: sparkleAnim 0.8s ease-out forwards;
+}
+
+@keyframes sparkleAnim {
+    0% {
+        transform: scale(1) translateY(0);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(0) translateY(-40px);
+        opacity: 0;
+    }
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    padding: 40px 20px;
+    background: linear-gradient(180deg, #fff0f3 0%, #ffe0ec 30%, #ffd6e0 60%, var(--cream) 100%);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(circle at 20% 30%, rgba(253, 121, 168, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 80% 70%, rgba(162, 155, 254, 0.15) 0%, transparent 50%),
+        radial-gradient(circle at 50% 50%, rgba(255, 107, 157, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.hero-couple-art {
+    position: relative;
+    margin-bottom: 30px;
+    animation: gentleBounce 3s ease-in-out infinite;
+}
+
+@keyframes gentleBounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+.couple-svg {
+    width: 280px;
+    height: 280px;
+    filter: drop-shadow(0 20px 40px rgba(255, 107, 157, 0.3));
+}
+
+.heart-pulse {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 40px;
+    animation: heartBeat 1.2s ease-in-out infinite;
+}
+
+@keyframes heartBeat {
+
+    0%,
+    100% {
+        transform: translateX(-50%) scale(1);
+    }
+
+    15% {
+        transform: translateX(-50%) scale(1.3);
+    }
+
+    30% {
+        transform: translateX(-50%) scale(1);
+    }
+
+    45% {
+        transform: translateX(-50%) scale(1.2);
+    }
+
+    60% {
+        transform: translateX(-50%) scale(1);
+    }
+}
+
+.hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 2px solid var(--pink);
+    border-radius: 50px;
+    padding: 10px 28px;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+    color: var(--pink-deep);
+    margin-bottom: 20px;
+    animation: fadeSlideUp 1s ease-out 0.3s both;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2.8rem, 7vw, 5.5rem);
+    color: var(--pink-deep);
+    line-height: 1.2;
+    margin-bottom: 15px;
+    animation: fadeSlideUp 1s ease-out 0.5s both;
+    text-shadow: 0 4px 20px rgba(232, 67, 147, 0.2);
+}
+
+.hero h2 {
+    font-family: 'Quicksand', sans-serif;
+    font-weight: 400;
+    font-size: clamp(1rem, 2.5vw, 1.4rem);
+    color: var(--text-soft);
+    max-width: 500px;
+    line-height: 1.8;
+    animation: fadeSlideUp 1s ease-out 0.7s both;
+}
+
+.scroll-hint {
+    position: absolute;
+    bottom: 30px;
+    animation: fadeSlideUp 1s ease-out 1.5s both;
+    color: var(--pink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    font-family: 'Caveat', cursive;
+    font-size: 1.2rem;
+}
+
+.scroll-hint .arrow {
+    font-size: 1.5rem;
+    animation: bounce 1.5s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(8px);
+    }
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.counter-section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, var(--cream) 0%, #fff 100%);
+}
+
+.counter-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--pink-deep);
+    margin-bottom: 40px;
+}
+
+.counters {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.counter-card {
+    background: white;
+    border-radius: 24px;
+    padding: 30px 35px;
+    box-shadow: 0 10px 40px rgba(255, 107, 157, 0.12);
+    border: 2px solid var(--pink-light);
+    min-width: 140px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.counter-card:hover {
+    transform: translateY(-8px) scale(1.05);
+    box-shadow: 0 20px 50px rgba(255, 107, 157, 0.25);
+}
+
+.counter-card .number {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--pink-deep);
+    line-height: 1;
+}
+
+.counter-card .label {
+    font-size: 0.85rem;
+    color: var(--text-soft);
+    margin-top: 8px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+}
+
+.letter-section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px 100px;
+    background: linear-gradient(180deg, #fff 0%, #fff5f7 50%, #ffe8ef 100%);
+}
+
+.letter-container {
+    max-width: 750px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.letter-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.letter-header .emoji-art {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    display: block;
+    animation: gentleBounce 3s ease-in-out infinite;
+}
+
+.letter-header h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    color: var(--pink-deep);
+}
+
+.letter-card {
+    background: white;
+    border-radius: 30px;
+    padding: clamp(30px, 5vw, 60px);
+    box-shadow: 0 25px 80px rgba(255, 107, 157, 0.12), 0 0 0 1px rgba(255, 107, 157, 0.08);
+    position: relative;
+    overflow: hidden;
+}
+
+.letter-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--pink), var(--lavender), var(--rose), var(--coral));
+}
+
+.letter-card::after {
+    content: '💌';
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 2rem;
+    opacity: 0.3;
+}
+
+.letter-card .greeting {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: var(--pink-deep);
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.letter-card .body {
+    font-family: 'Quicksand', sans-serif;
+    font-size: clamp(0.95rem, 2vw, 1.08rem);
+    line-height: 2;
+    color: var(--text-dark);
+    text-align: justify;
+}
+
+.letter-card .body .highlight {
+    color: var(--pink-deep);
+    font-weight: 700;
+}
+
+.letter-card .signature {
+    margin-top: 35px;
+    text-align: right;
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.6rem;
+    color: var(--pink-deep);
+}
+
+.reasons-section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px 100px;
+    background: linear-gradient(180deg, #ffe8ef 0%, #fff0f5 50%, #f8f0ff 100%);
+}
+
+.reasons-header {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.reasons-header h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--pink-deep);
+    margin-bottom: 10px;
+}
+
+.reasons-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.reason-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    padding: 30px;
+    text-align: center;
+    border: 2px solid transparent;
+    transition: all 0.4s ease;
+    opacity: 0;
+    transform: translateY(40px);
+    box-shadow: 0 8px 30px rgba(255, 107, 157, 0.08);
+}
+
+.reason-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reason-card:hover {
+    border-color: var(--pink);
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 50px rgba(255, 107, 157, 0.2);
+}
+
+.reason-card .icon {
+    font-size: 2.8rem;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.reason-card h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.4rem;
+    color: var(--pink-deep);
+    margin-bottom: 10px;
+}
+
+.reason-card p {
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    line-height: 1.7;
+}
+
+.promise-section {
+    position: relative;
+    z-index: 1;
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #f8f0ff 0%, #ffe0ec 50%, #fff0f3 100%);
+}
+
+.promise-section .couple-walking {
+    font-size: 5rem;
+    margin-bottom: 30px;
+    display: block;
+    animation: gentleBounce 4s ease-in-out infinite;
+}
+
+.promise-section h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--pink-deep);
+    margin-bottom: 30px;
+}
+
+.promises {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.promise-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 20px 25px;
+    text-align: left;
+    box-shadow: 0 5px 20px rgba(255, 107, 157, 0.08);
+    opacity: 0;
+    transform: translateX(-30px);
+    transition: all 0.5s ease;
+}
+
+.promise-item.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.promise-item:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 30px rgba(255, 107, 157, 0.18);
+}
+
+.promise-item .p-icon {
+    font-size: 2rem;
+    flex-shrink: 0;
+}
+
+.promise-item p {
+    font-size: 1rem;
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+.promise-item p strong {
+    color: var(--pink-deep);
+    font-weight: 700;
+}
+
+.game-section {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px 100px;
+    background: linear-gradient(180deg, #fff0f3 0%, #fce4ec 30%, #f8f0ff 60%, #ffe8ef 100%);
+}
+
+.game-section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.game-section-header .emoji-art {
+    font-size: 3rem;
+    margin-bottom: 15px;
+    display: block;
+    animation: gentleBounce 3s ease-in-out infinite;
+}
+
+.game-section-header h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--pink-deep);
+    margin-bottom: 10px;
+}
+
+.game-section-header p {
+    font-size: 1rem;
+    color: var(--text-soft);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.games-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.game-card {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 15px 50px rgba(255, 107, 157, 0.12);
+    border: 2px solid var(--pink-light);
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.6s ease;
+}
+
+.game-card.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.game-card h3 {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.8rem;
+    color: var(--pink-deep);
+    margin-bottom: 8px;
+}
+
+.game-card .game-desc {
+    font-size: 0.92rem;
+    color: var(--text-soft);
+    margin-bottom: 25px;
+    line-height: 1.6;
+}
+
+.memory-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    max-width: 380px;
+    margin: 0 auto 20px;
+}
+
+.memory-cell {
+    aspect-ratio: 1;
+    border-radius: 16px;
+    background: linear-gradient(135deg, var(--pink), var(--rose));
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    cursor: pointer;
+    transition: transform 0.4s ease, background 0.3s ease;
+    user-select: none;
+    box-shadow: 0 4px 15px rgba(255, 107, 157, 0.2);
+}
+
+.memory-cell:hover {
+    transform: scale(1.08);
+}
+
+.memory-cell.flipped {
+    background: white;
+    border: 2px solid var(--pink);
+    transform: rotateY(180deg);
+}
+
+.memory-cell.matched {
+    background: var(--pink-light);
+    border: 2px solid var(--pink);
+    animation: matchPop 0.5s ease;
+}
+
+@keyframes matchPop {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.memory-cell .cell-front {
+    display: block;
+}
+
+.memory-cell.flipped .cell-front,
+.memory-cell.matched .cell-front {
+    display: none;
+}
+
+.memory-cell .cell-back {
+    display: none;
+}
+
+.memory-cell.flipped .cell-back,
+.memory-cell.matched .cell-back {
+    display: block;
+}
+
+.game-message {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.4rem;
+    color: var(--pink-deep);
+    margin-top: 15px;
+    min-height: 40px;
+}
+
+.game-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 30px;
+    border-radius: 50px;
+    background: linear-gradient(135deg, var(--pink), var(--pink-deep));
+    color: white;
+    border: none;
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 5px 20px rgba(232, 67, 147, 0.3);
+}
+
+.game-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 10px 30px rgba(232, 67, 147, 0.4);
+}
+
+.puzzle-word-bank {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.puzzle-word {
+    padding: 10px 20px;
+    border-radius: 50px;
+    background: white;
+    border: 2px solid var(--pink);
+    font-family: 'Quicksand', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--pink-deep);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    user-select: none;
+}
+
+.puzzle-word:hover {
+    background: var(--pink-light);
+    transform: scale(1.08);
+}
+
+.puzzle-word.selected {
+    background: var(--pink-deep);
+    color: white;
+    transform: scale(0.95);
+}
+
+.puzzle-word.correct {
+    background: #a29bfe;
+    color: white;
+    border-color: #a29bfe;
+    pointer-events: none;
+}
+
+.puzzle-sentence {
+    font-family: 'Quicksand', sans-serif;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    line-height: 2;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    margin-bottom: 15px;
+}
+
+.puzzle-blank {
+    display: inline-block;
+    min-width: 100px;
+    border-bottom: 3px dashed var(--pink);
+    padding: 2px 8px;
+    margin: 0 4px;
+    color: var(--pink-deep);
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.puzzle-blank.filled {
+    border-bottom-style: solid;
+    background: var(--pink-light);
+    border-radius: 8px;
+}
+
+.catch-game-area {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    background: linear-gradient(180deg, #fff5f7, #ffe0ec);
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 15px;
+    border: 2px solid var(--pink-light);
+    cursor: none;
+}
+
+.catch-basket {
+    position: absolute;
+    bottom: 10px;
+    width: 60px;
+    height: 40px;
+    font-size: 2.2rem;
+    text-align: center;
+    line-height: 40px;
+    transition: left 0.05s linear;
+    pointer-events: none;
+}
+
+.catch-heart {
+    position: absolute;
+    font-size: 1.5rem;
+    animation: heartFall linear forwards;
+    pointer-events: none;
+}
+
+@keyframes heartFall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+
+    100% {
+        transform: translateY(320px) rotate(360deg);
+    }
+}
+
+.catch-score {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.5rem;
+    color: var(--pink-deep);
+}
+
+.footer {
+    position: relative;
+    z-index: 1;
+    padding: 80px 20px 50px;
+    text-align: center;
+    background: linear-gradient(180deg, #fff0f3 0%, var(--pink-deep) 100%);
+}
+
+.footer .big-heart {
+    font-size: 5rem;
+    display: block;
+    margin-bottom: 20px;
+    animation: heartBeat 1.2s ease-in-out infinite;
+}
+
+.footer h2 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}
+
+.footer p {
+    font-family: 'Caveat', cursive;
+    font-size: 1.4rem;
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: 40px;
+}
+
+.footer .initials {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50px;
+    padding: 15px 40px;
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+    color: white;
+}
+
+.footer .made-with {
+    margin-top: 50px;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.music-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 100;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: 2px solid var(--pink);
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    box-shadow: 0 5px 20px rgba(255, 107, 157, 0.25);
+    transition: transform 0.3s ease;
+}
+
+.music-btn:hover {
+    transform: scale(1.15);
+}
+
+#confetti-canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9998;
+}
+
+@media (max-width: 600px) {
+    .counters {
+        gap: 15px;
+    }
+
+    .counter-card {
+        padding: 20px 25px;
+        min-width: 110px;
+    }
+
+    .counter-card .number {
+        font-size: 2.2rem;
+    }
+
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .couple-svg {
+        width: 200px;
+        height: 200px;
+    }
+
+    .memory-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        max-width: 300px;
+    }
+
+    .catch-game-area {
+        height: 250px;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.8s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+</style></head><body><div class="hearts-bg" id="heartsBg"></div><canvas id="confetti-canvas"></canvas><section class="hero"><div class="hero-couple-art"><div class="heart-pulse">💕</div><svg class="couple-svg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg"><circle cx="200" cy="210" r="160" fill="#ffe0ec" opacity="0.5" /><ellipse cx="200" cy="340" rx="120" ry="15" fill="#ffc8dd" opacity="0.4" /><g transform="translate(140, 120)"><rect x="15" y="80" width="50" height="70" rx="18" fill="#6c5ce7" /><circle cx="40" cy="55" r="38" fill="#ffeaa7" /><path d="M10 45 Q15 15 40 12 Q65 15 70 45 Q68 30 40 25 Q12 30 10 45Z" fill="#2d3436" /><circle cx="28" cy="52" r="4" fill="#2d3436" /><circle cx="52" cy="52" r="4" fill="#2d3436" /><circle cx="30" cy="50" r="1.5" fill="white" /><circle cx="54" cy="50" r="1.5" fill="white" /><path d="M28 65 Q40 78 52 65" stroke="#e17055" stroke-width="2.5" fill="none" stroke-linecap="round" /><ellipse cx="20" cy="62" rx="7" ry="4" fill="#ff9ff3" opacity="0.4" /><ellipse cx="60" cy="62" rx="7" ry="4" fill="#ff9ff3" opacity="0.4" /><path d="M60 100 Q85 110 100 95" stroke="#ffeaa7" stroke-width="12" fill="none" stroke-linecap="round" /><rect x="22" y="148" width="14" height="50" rx="7" fill="#2d3436" /><rect x="44" y="148" width="14" height="50" rx="7" fill="#2d3436" /><ellipse cx="29" cy="200" rx="12" ry="7" fill="#636e72" /><ellipse cx="51" cy="200" rx="12" ry="7" fill="#636e72" /><text x="40" y="225" text-anchor="middle" font-family="Caveat, cursive" font-size="14" fill="#6c5ce7" font-weight="700">Day</text></g><g transform="translate(210, 120)"><path d="M15 80 Q10 120 5 155 Q40 165 75 155 Q70 120 65 80 Q40 75 15 80Z" rx="15" fill="#fd79a8" /><circle cx="40" cy="55" r="38" fill="#ffeaa7" /><path d="M5 55 Q5 10 40 8 Q75 10 75 55 Q73 35 60 28 Q40 22 20 28 Q7 35 5 55Z" fill="#e17055" /><path d="M5 55 Q2 90 8 120" stroke="#e17055" stroke-width="10" fill="none" stroke-linecap="round" /><path d="M75 55 Q78 90 72 120" stroke="#e17055" stroke-width="10" fill="none" stroke-linecap="round" /><circle cx="28" cy="52" r="4" fill="#2d3436" /><circle cx="52" cy="52" r="4" fill="#2d3436" /><circle cx="30" cy="50" r="1.5" fill="white" /><circle cx="54" cy="50" r="1.5" fill="white" /><path d="M24 47 L22 43" stroke="#2d3436" stroke-width="1.5" stroke-linecap="round" /><path d="M48 47 L46 43" stroke="#2d3436" stroke-width="1.5" stroke-linecap="round" /><path d="M28 65 Q40 78 52 65" stroke="#e17055" stroke-width="2.5" fill="none" stroke-linecap="round" /><ellipse cx="20" cy="62" rx="7" ry="4" fill="#ff9ff3" opacity="0.5" /><ellipse cx="60" cy="62" rx="7" ry="4" fill="#ff9ff3" opacity="0.5" /><path d="M15 95 Q-5 105 -20 95" stroke="#ffeaa7" stroke-width="12" fill="none" stroke-linecap="round" /><rect x="22" y="148" width="13" height="45" rx="6" fill="#ffeaa7" /><rect x="44" y="148" width="13" height="45" rx="6" fill="#ffeaa7" /><ellipse cx="29" cy="195" rx="11" ry="7" fill="#fd79a8" /><ellipse cx="51" cy="195" rx="11" ry="7" fill="#fd79a8" /><g transform="translate(65, 25)"><path d="M0 0 Q-8 -10 -3 -15 Q2 -10 0 0 Q8 -10 3 -15 Q-2 -10 0 0Z" fill="#ff6b9d" /></g><text x="40" y="220" text-anchor="middle" font-family="Caveat, cursive" font-size="13" fill="#e84393" font-weight="700">Cheesecake</text></g><g transform="translate(186, 190)"><path d="M14 5 Q14 0 10 0 Q5 0 5 5 Q5 0 0 0 Q-4 0 -4 5 Q-4 12 5 18 Q14 12 14 5Z" fill="#ff6b9d" transform="scale(1.8)"><animateTransform attributeName="transform" type="scale" values="1.8;2.1;1.8" dur="1s" repeatCount="indefinite" /></path></g><text x="130" y="110" font-size="16" opacity="0.6">💗</text><text x="280" y="100" font-size="14" opacity="0.5">💕</text><text x="310" y="170" font-size="12" opacity="0.4">✨</text><text x="100" y="180" font-size="13" opacity="0.5">✨</text></svg></div><span class="hero-badge">🗓️ Day 💕 Cheesecake · 2 Months</span><h1>HAAAPPIESST TWOO MONTHSS,
+<br/>MY CHEESECAKE 🍰</h1><h2>Mera Pyaara Bacha,
+my Tulip 🌷 Two months of pure magic,
+endless love,
+and a bond that grows stronger every single day 💕</h2><div class="scroll-hint"><span>Scroll down for more love,
+Cheesecake</span><span class="arrow">↓</span></div></section><section class="counter-section"><h2 class="fade-in">Every Second With You Counts,
+My Tulip 🕰️🌷</h2><div class="counters fade-in"><div class="counter-card"><div class="number" id="days">0</div><div class="label">Days</div></div><div class="counter-card"><div class="number" id="hours">0</div><div class="label">Hours</div></div><div class="counter-card"><div class="number" id="minutes">0</div><div class="label">Minutes</div></div><div class="counter-card"><div class="number" id="seconds">0</div><div class="label">Seconds</div></div></div></section><section class="letter-section"><div class="letter-container"><div class="letter-header fade-in"><span class="emoji-art">💌</span><h2>A Letter From Day's Heart to Cheesecake</h2>
+ </div><div class="letter-card fade-in"><div class="greeting">HAAAPPIESST TWOO MONTHSS ANNIVERSARYYY,
+MYYYY BABBBY 🌹</div><div class="body"><span class="highlight">Mera Pyaara Bacha,
+my Cheesecake 🍰</span>,
+two months ago,
+something shifted in my universe and that shift was you. I completely lost myself babby,
+it was <span class="highlight">you</span>whoo helped mee and gott me out off there... I love you so deeply,
+so completely,
+that words almost feel too small to hold what I feel. But I want to try,
+because you deserve to know exactly how much you mean to me. <br/><br/>You are <span class="highlight">my everything</span>,
+not just a part of my world,
+but the entire world itselfff. You are the reason my days feelll warmer,
+my nights feel safer,
+and my heart feels fuller than I ever thought possible. I have devoted myself to you,
+wholly and without hesitation,
+because loving you doesn't feel like a choice, it feels like the most natural thing I have ever done.
+ <br/><br/>I would do <span class="highlight">anything</span>,
+absolutely anything,
+to see you smile,
+to hear you laugh,
+to make sure you are happy. And in the moments when happiness feels far away,
+I will be right there,
+to comfort you,
+to hold you,
+to protect you,
+to carry whatever weight you are carrying,
+because that is what you deserveee,
+always. <br/><br/>You are <span class="highlight">my baby,
+my Cheesecake</span>,
+and you will always,
+always be my baby,
+no matter what. I know that life is not always kind. I know some days will be dark,
+and some will be even ddarker,
+but I need you to know that <span class="highlight">I will never leave your side</span>. Not in the storms,
+not in the silence,
+not ever. You are not just someone I love,
+you are a part of me. You are more than myself. You are <span class="highlight">my soul</span>walking outside of my body. <br/><br/>I cannot imagine the next moment without you in it;
+I cannot picture a life that does not have your name written all over it. I don't believe in God, but I believe in <span class="highlight">you, Tulip</span>, because you are the divine energy in my life. You are myy faith, my miracle, my answered prayer that I never even knew how to ask for. Before you, I was just existing. After you, I am <span class="highlight">truly living</span>.
+ <br/><br/>You make me feel things I have never felt beforeee and what moves me the most is that I can be completely,
+<span class="highlight">myself</span>with you. No walls,
+no masks,
+no pretending. I am vulnerable with you in a way I havve never been with anyone,
+and that vulnerability doesn't scare me, it feels like <span class="highlight">home</span>. You have changed me, healed parts of me I didn' t even know were broken,
+and loved me in ways I didn't know I needed.
+ <br/><br/>I love you more than I have ever loved anything in this world,
+and I will spend every single day proving that to you,
+not just in words,
+but in every little thing I do. You are mine,
+and I am yours,
+completely,
+endlessly,
+with every piece of my heart. 💕 <br/><br/><span class="highlight">Your Day,
+forever and always 🤍</span></div><div class="signature">Forever & Always Yours,
+Day 💗</div></div></div></section><section class="reasons-section"><div class="reasons-header fade-in"><h2>Why Cheesecake Means Everything To Day 💫</h2></div><div class="reasons-grid"><div class="reason-card"><span class="icon">🌍</span><h3>My Whole World</h3><p>You are not just a part of my world,
+you ARE my world,
+Cheesecake. Everything revolves around you,
+mera pyaara bacha.</p></div><div class="reason-card"><span class="icon">🫂</span><h3>My Savior</h3><p>When I completely lost myself,
+it was YOU who found me and got me out. You saved me,
+babby. You always do.</p></div><div class="reason-card"><span class="icon">🏠</span><h3>My Safe Place</h3><p>With you,
+I can be my truest,
+most vulnerable self. You are my home,
+my comfort,
+my peace,
+Tulip.</p></div><div class="reason-card"><span class="icon">✨</span><h3>My Divine Energy</h3><p>I may not believe in God,
+but you are the closest thing to divinity I have ever known. You are my faith.</p></div><div class="reason-card"><span class="icon">🛡️</span><h3>My Forever Promise</h3><p>Dark days or darker,
+I will always be right there. Comforting,
+supporting,
+protecting my Cheesecake.</p></div><div class="reason-card"><span class="icon">🫀</span><h3>My Soul</h3><p>You are not just someone I love. You are more than myself,
+you are my soul walking beside me,
+Tulip.</p></div><div class="reason-card"><span class="icon">🦋</span><h3>My Transformation</h3><p>Before you,
+I was just existing. After you,
+I started truly living. You changed everything,
+Cheesecake.</p></div></div></section><section class="promise-section"><span class="couple-walking">👫</span><h2 class="fade-in">Day's Promises To Cheesecake 💍</h2>
+ <div class="promises"><div class="promise-item"><span class="p-icon">💪</span><p>I promise to <strong>always protect you</strong>,
+from the world,
+from sadness,
+from anything that tries to dim your light,
+my Tulip.</p></div><div class="promise-item"><span class="p-icon">🤗</span><p>I promise to <strong>always comfort you</strong>,
+to hold you in the storms and whisper that everything will be okay,
+Cheesecake.</p></div><div class="promise-item"><span class="p-icon">🌟</span><p>I promise to <strong>do everything for your happiness</strong>,
+because your smile is the most beautiful thing I have ever seen.</p></div><div class="promise-item"><span class="p-icon">🤝</span><p>I promise to <strong>never leave</strong>,
+not in the dark days,
+not in the darker ones. I am yours,
+always,
+my baby.</p></div><div class="promise-item"><span class="p-icon">💎</span><p>I promise to <strong>love you endlessly</strong>,
+more than yesterday,
+less than tomorrow. Every single day,
+without fail.</p></div><div class="promise-item"><span class="p-icon">🏡</span><p>I promise to <strong>always be your safe place</strong>,
+where you can be yourself,
+be vulnerable,
+and always feel at home with your Day.</p></div></div></section><section class="game-section"><div class="game-section-header fade-in"><span class="emoji-art">🎮</span><h2>Play With Me,
+Cheesecake 💕</h2><p>I made these little games just for you because even our fun should be full of love 🥰</p></div><div class="games-container"><div class="game-card" id="memoryGame"><h3>💕 Love Memory Match</h3><p class="game-desc">Find the matching pairs,
+Cheesecake ! Each match reveals something about us 🥰</p><div class="memory-grid" id="memoryGrid"></div><div class="game-message" id="memoryMsg"></div><button class="game-btn" onclick="initMemoryGame()">Play Again 🔄</button></div><div class="game-card" id="puzzleGame"><h3>📝 Complete Our Love Sentence</h3><p class="game-desc">Tap the words in the right order to complete what Day says to Cheesecake 💌</p><div class="puzzle-sentence" id="puzzleSentence"></div><div class="puzzle-word-bank" id="puzzleBank"></div><div class="game-message" id="puzzleMsg"></div><button class="game-btn" onclick="initPuzzleGame()">New Sentence 🔄</button></div><div class="game-card" id="catchGame"><h3>💖 Catch Day's Hearts</h3>
+ <p class="game-desc">Move around and catch all the hearts Day is sending to Cheesecake ! 🧺💗</p><div class="catch-game-area" id="catchArea"><div class="catch-basket" id="catchBasket">🧺</div></div><div class="catch-score">Hearts caught: <span id="catchScore">0</span></div><button class="game-btn" onclick="startCatchGame()">Start Game 💕</button></div></div></section><section class="footer"><span class="big-heart">💖</span><h2>I Love You More Than Words Can Say,
+Cheesecake</h2><p>Two months down,
+forever to go... You are mine and I am yours,
+my Tulip 🌙✨</p><div class="initials">Day 💕 Cheesecake</div><div class="made-with"><br/><br/>Made with all my love,
+just for you,
+Cheesecake 💗~Your Day</div></section><button class="music-btn" id="musicBtn" title="Toggle background music">🎵</button><script>const heartsBg=document.getElementById('heartsBg');
+const heartEmojis=['💕',
+'💗',
+'💖',
+'💘',
+'💝',
+'❤️',
+'🩷',
+'🤍',
+'✨',
+'🌸',
+'🌷',
+'🍰'];
+
+function createFloatingHeart() {
+    const h=document.createElement('span');
+    h.className='floating-heart';
+    h.textContent=heartEmojis[Math.floor(Math.random()*heartEmojis.length)];
+    h.style.left=Math.random()*100+'%';
+    h.style.fontSize=(14+Math.random()*20)+'px';
+    h.style.animationDuration=(8+Math.random()*12)+'s';
+    h.style.animationDelay=Math.random()*2+'s';
+    heartsBg.appendChild(h);
+    setTimeout(()=>h.remove(), 22000);
+}
+
+setInterval(createFloatingHeart, 800);
+for(let i=0; i<15; i++)setTimeout(createFloatingHeart, i*200);
+
+let sT=0;
+
+document.addEventListener('mousemove', (e)=> {
+        if(Date.now()-sT<80)return; sT=Date.now();
+        const s=document.createElement('span'); s.className='sparkle';
+        s.textContent=['✨', '💗', '⭐', '🌟', '💕', '🌷', '🍰'][Math.floor(Math.random()*7)];
+        s.style.left=e.clientX+'px'; s.style.top=e.clientY+'px';
+        document.body.appendChild(s); setTimeout(()=>s.remove(), 800);
+    });
+
+const startDate=new Date(2026, 1, 27);
+
+function updateCounter() {
+    const now=new Date(),
+    diff=now-startDate;
+    document.getElementById('days').textContent=Math.floor(diff/(1000*60*60*24));
+    document.getElementById('hours').textContent=Math.floor((diff/(1000*60*60))%24);
+    document.getElementById('minutes').textContent=Math.floor((diff/(1000*60))%60);
+    document.getElementById('seconds').textContent=Math.floor((diff/1000)%60);
+}
+
+setInterval(updateCounter, 1000);
+updateCounter();
+
+const observer=new IntersectionObserver((entries)=> {
+        entries.forEach((entry, i)=> {
+                if(entry.isIntersecting)setTimeout(()=>entry.target.classList.add('visible'), i*100);
+            });
+    }
+
+    , {
+    threshold:0.15, rootMargin:'0px 0px -50px 0px'
+});
+document.querySelectorAll('.fade-in,.reason-card,.promise-item,.game-card').forEach(el=>observer.observe(el));
+
+const cc=document.getElementById('confetti-canvas'),
+cx=cc.getContext('2d');
+cc.width=window.innerWidth;
+cc.height=window.innerHeight;
+
+window.addEventListener('resize', ()=> {
+        cc.width=window.innerWidth; cc.height=window.innerHeight;
+    });
+const cp=[],
+ccols=['#ff6b9d',
+'#a29bfe',
+'#fd79a8',
+'#ffeaa7',
+'#ff7675',
+'#fab1a0',
+'#ff9ff3',
+'#f368e0'];
+
+function makeConfetti() {
+    for(let i=0; i<150; i++)cp.push({
+        x:Math.random()*cc.width, y:-20-Math.random()*300, w:6+Math.random()*6, h:3+Math.random()*4, color:ccols[Math.floor(Math.random()*ccols.length)], speed:2+Math.random()*3, angle:Math.random()*Math.PI*2, spin:(Math.random()-0.5)*0.2, drift:(Math.random()-0.5)*1, opacity:1, decay:0.003+Math.random()*0.003
+    });
+}
+
+function animConfetti() {
+    cx.clearRect(0, 0, cc.width, cc.height);
+    let a=false;
+
+    cp.forEach(p=> {
+            if(p.opacity<=0)return; a=true; p.y+=p.speed; p.x+=p.drift; p.angle+=p.spin; p.opacity-=p.decay; cx.save(); cx.translate(p.x, p.y); cx.rotate(p.angle); cx.globalAlpha=Math.max(0, p.opacity); cx.fillStyle=p.color; cx.fillRect(-p.w/2, -p.h/2, p.w, p.h); cx.restore();
+        });
+    if(a)requestAnimationFrame(animConfetti);
+}
+
+setTimeout(()=> {
+        makeConfetti(); animConfetti();
+    }
+
+    , 500);
+
+document.getElementById('musicBtn').addEventListener('click', function() {
+        this.textContent=this.textContent==='🎵' ?'🔇':'🎵';
+    });
+
+// MEMORY MATCH
+const memPairs=[ {
+    emoji: '💕', msg:'Day loves Cheesecake!'
+}
+
+,
+{
+emoji: '🌷', msg:'Tulip, my beautiful flower!'
+}
+
+,
+{
+emoji: '🍰', msg:'My sweet Cheesecake!'
+}
+
+,
+{
+emoji: '🏠', msg:'You are my home, baby!'
+}
+
+,
+{
+emoji: '🫂', msg:'My savior, my everything!'
+}
+
+,
+{
+emoji: '✨', msg:'You are my divine energy!'
+}
+
+,
+{
+emoji: '🛡️', msg:'I will always protect you!'
+}
+
+,
+{
+emoji: '🦋', msg:'You transformed my life!'
+}
+
+];
+let mCards=[],
+mFlipped=[],
+mMatched=0,
+mLocked=false;
+
+function initMemoryGame() {
+    const g=document.getElementById('memoryGrid'),
+    m=document.getElementById('memoryMsg');
+    m.textContent='';
+    mMatched=0;
+    mFlipped=[];
+    mLocked=false;
+
+    mCards=[...memPairs,
+    ...memPairs].sort(()=>Math.random()-0.5).map((item, i)=>({
+            ...item, id:i, matched:false
+        }));
+g.innerHTML='';
+
+mCards.forEach((card, i)=> {
+        const c=document.createElement('div'); c.className='memory-cell';
+        c.innerHTML='<span class="cell-front">💗</span><span class="cell-back">' +card.emoji+'</span>';
+        c.addEventListener('click', ()=>flipCard(i, c)); g.appendChild(c);
+    });
+}
+
+function flipCard(i, cell) {
+    if(mLocked||mCards[i].matched||mFlipped.length>=2||mFlipped.find(f=>f.index===i))return;
+    cell.classList.add('flipped');
+
+    mFlipped.push({
+        index:i, cell, emoji:mCards[i].emoji, msg:mCards[i].msg
+    });
+
+if(mFlipped.length===2) {
+    mLocked=true;
+    const[a,
+    b]=mFlipped;
+
+    if(a.emoji===b.emoji) {
+        setTimeout(()=> {
+                a.cell.classList.add('matched'); b.cell.classList.add('matched');
+                mCards[a.index].matched=true; mCards[b.index].matched=true; mMatched++;
+                document.getElementById('memoryMsg').textContent=a.msg; mFlipped=[]; mLocked=false;
+                if(mMatched===8)document.getElementById('memoryMsg').textContent='🎉 You found them all, Cheesecake! Just like how you found me 💕';
+            }
+
+            , 400);
+    }
+
+    else {
+        setTimeout(()=> {
+                a.cell.classList.remove('flipped'); b.cell.classList.remove('flipped'); mFlipped=[]; mLocked=false;
+            }
+
+            , 800);
+    }
+}
+}
+
+initMemoryGame();
+
+// LOVE PUZZLE
+const puzzles=[ {
+    sentence: 'Cheesecake, you are my ___ and my ___', blanks:['everything', 'soul'], distractors:['phone', 'shoe']
+}
+
+,
+{
+sentence: 'Day will always ___ and ___ his Cheesecake', blanks:['protect', 'love'], distractors:['ignore', 'forget']
+}
+
+,
+{
+sentence: 'Tulip is my ___ and my ___', blanks:['divine energy', 'home'], distractors:['homework', 'landlord']
+}
+
+,
+{
+sentence: 'Before Cheesecake, Day was just ___. After her, he is truly ___', blanks:['existing', 'living'], distractors:['sleeping', 'eating']
+}
+
+,
+{
+sentence: 'Day loves Cheesecake more than ___ in this ___', blanks:['anything', 'world'], distractors:['pizza', 'building']
+}
+
+,
+];
+let curPuz=null,
+pFilled=[];
+
+function initPuzzleGame() {
+    curPuz=puzzles[Math.floor(Math.random()*puzzles.length)];
+    pFilled=[];
+    document.getElementById('puzzleMsg').textContent='';
+    let html=curPuz.sentence;
+
+    curPuz.blanks.forEach((_, i)=> {
+            html=html.replace('___', '<span class="puzzle-blank" data-index="' +i+'">???</span>');
+        });
+    document.getElementById('puzzleSentence').innerHTML=html;
+    const bank=document.getElementById('puzzleBank');
+    const all=[...curPuz.blanks,
+    ...curPuz.distractors].sort(()=>Math.random()-0.5);
+    bank.innerHTML='';
+
+    all.forEach(w=> {
+            const b=document.createElement('span'); b.className='puzzle-word'; b.textContent=w;
+            b.addEventListener('click', ()=>selPuzWord(w, b)); bank.appendChild(b);
+        });
+}
+
+function selPuzWord(w, btn) {
+    if(btn.classList.contains('correct'))return;
+    const next=pFilled.length;
+    if(next>=curPuz.blanks.length)return;
+
+    if(w===curPuz.blanks[next]) {
+        btn.classList.add('correct');
+        const bl=document.querySelector('.puzzle-blank[data-index="' +next+'"]');
+        bl.textContent=w;
+        bl.classList.add('filled');
+        pFilled.push(w);
+        if(pFilled.length===curPuz.blanks.length)document.getElementById('puzzleMsg').textContent='🎉 Perfecttt Cheesecake! You know our love so well! 💕';
+    }
+
+    else {
+        btn.classList.add('selected');
+        setTimeout(()=>btn.classList.remove('selected'), 500);
+        document.getElementById('puzzleMsg').textContent='Hmm not that one, try again baby! 🥰';
+    }
+}
+
+initPuzzleGame();
+
+// CATCH HEARTS
+let cScore=0,
+cInt=null,
+cActive=false;
+
+function startCatchGame() {
+    if(cActive)return;
+    cActive=true;
+    cScore=0;
+    document.getElementById('catchScore').textContent='0';
+    const area=document.getElementById('catchArea'),
+    basket=document.getElementById('catchBasket');
+    area.querySelectorAll('.catch-heart').forEach(h=>h.remove());
+
+    const moveH=(e)=> {
+        const r=area.getBoundingClientRect();
+        let x=e.touches?e.touches[0].clientX-r.left: e.clientX-r.left;
+        x=Math.max(30, Math.min(r.width-30, x));
+        basket.style.left=(x-30)+'px';
+    }
+
+    ;
+    area.addEventListener('mousemove', moveH);
+
+    area.addEventListener('touchmove', moveH, {
+        passive:true
+    });
+let dropped=0;
+const max=30;
+
+cInt=setInterval(async ()=> {
+        if(dropped>=max) {
+            clearInterval(cInt); cActive=false;
+            const s=document.getElementById('catchScore');
+            s.textContent=cScore + ' - Fetching surprise from Day... 💕';
+            try {
+                const res = await fetch('/api/reward?score=' + cScore);
+                const data = await res.json();
+                
+                let rw = document.getElementById('backendReward');
+                if(!rw) {
+                    rw = document.createElement('div');
+                    rw.id = 'backendReward';
+                    rw.style.marginTop = '20px';
+                    rw.style.padding = '15px';
+                    rw.style.background = 'rgba(255, 255, 255, 0.9)';
+                    rw.style.borderRadius = '15px';
+                    rw.style.border = '2px dashed var(--pink)';
+                    rw.style.color = 'var(--pink-deep)';
+                    s.parentNode.parentNode.appendChild(rw);
+                }
+                rw.innerHTML = '<strong>' + (data.title || '') + '</strong><br/><br/>' + (data.message || '');
+                s.textContent=cScore+' 🎉 Game Over!';
+            } catch(e) {
+                if(cScore>=20)s.textContent=cScore+' 🎉 AMAZINGGG Cheesecake!';
+                else if(cScore>=10)s.textContent=cScore+' 💕 Great job baby!';
+                else s.textContent=cScore+' 🥰 Try again Cheesecake!'; 
+            }
+            return;
+        }
+
+        dropped++; const h=document.createElement('span'); h.className='catch-heart';
+        h.textContent=['💗', '💕', '💖', '💘', '🌷', '🍰'][Math.floor(Math.random()*6)];
+        h.style.left=(Math.random()*(area.clientWidth-30))+'px'; h.style.top='0px';
+        h.style.animationDuration=(2+Math.random()*1.5)+'s'; area.appendChild(h);
+
+        const chk=setInterval(()=> {
+                const hR=h.getBoundingClientRect(), bR=basket.getBoundingClientRect();
+
+                if(hR.bottom>=bR.top&&hR.left<bR.right&&hR.right>bR.left&&hR.top<bR.bottom) {
+                    cScore++; document.getElementById('catchScore').textContent=cScore; h.remove(); clearInterval(chk);
+                }
+            }
+
+            , 50);
+
+        setTimeout(()=> {
+                clearInterval(chk); h.remove();
+            }
+
+            , 4000);
+    }
+
+    , 600);
+}
+
+</script></body></html>
